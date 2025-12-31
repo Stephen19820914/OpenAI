@@ -1,0 +1,22 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>
+
+
+    <div class="form-group">
+        <label for="prompt">Enter your prompt:</label>
+        <textarea name="userQuestion"  rows="10" cols="170"></textarea>
+    </div>
+    <button type="button" class="btn btn-primary" onclick="generateText()">Generate Text</button>
+    <div class="form-group">
+        <p id="result"></p>
+    </div>
+
+
+
+
